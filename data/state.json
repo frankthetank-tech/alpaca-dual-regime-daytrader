@@ -9,9 +9,9 @@
   "entry_stop_price": 399.27,
   "stop_loss_price": 404.06,
   "take_profit_price": 381.3,
-  "order_status": "NO_SETUP",
+  "order_status": "CLOSED_MOC",
   "order_id": null,
-  "last_updated": "2026-12-03T15:57:36.423857",
+  "last_updated": "2026-12-03T17:23:53.400478",
   "qualified_count": 0,
   "qualified_candidates": [],
   "active_orders": [
