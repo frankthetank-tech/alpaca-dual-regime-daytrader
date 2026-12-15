@@ -1,36 +1,45 @@
 {
-  "date": "2026-12-02",
-  "macro_regime": "NEUTRAL",
-  "spy_0945": 738.415,
-  "spy_sma50": 755.9801,
-  "spy_sma200": 733.871325,
-  "selected_candidate": null,
-  "direction": null,
-  "entry_stop_price": 399.27,
-  "stop_loss_price": 404.06,
-  "take_profit_price": 381.3,
-  "order_status": "CLOSED_MOC",
+  "date": "2026-12-15",
+  "macro_regime": "BEARISH",
+  "spy_0945": 700.6,
+  "spy_sma50": 747.5112000000001,
+  "spy_sma200": 735.3777749999999,
+  "selected_candidate": "PFE",
+  "direction": "SHORT",
+  "entry_stop_price": 26.8,
+  "stop_loss_price": 27.12,
+  "take_profit_price": 25.96,
+  "order_status": "2_ORDERS_PLACED",
   "order_id": null,
-  "last_updated": "2026-12-15T12:07:24.705624",
-  "qualified_count": 0,
-  "qualified_candidates": [],
+  "last_updated": "2026-12-15T14:45:58.260969",
+  "qualified_count": 13,
+  "qualified_candidates": [
+    "PFE",
+    "ADBE",
+    "BIO",
+    "EEM",
+    "STT",
+    "OVV",
+    "EQNR",
+    "DVN"
+  ],
   "active_orders": [
     {
-      "id": "3277d429-2bd9-45cb-99ba-d8324ccea435",
-      "symbol": "AMAT",
-      "qty": 22,
-      "price": 399.27,
+      "id": "8603e972-2591-4952-91bc-c4346a11c48e",
+      "symbol": "PFE",
+      "qty": 334,
+      "price": 26.8,
       "direction": "SHORT",
-      "cost": 8783.939999999999
+      "cost": 8951.2
     },
     {
-      "id": "e39444ed-e413-43f8-9e2c-3df5ce629150",
-      "symbol": "SOXX",
-      "qty": 18,
-      "price": 489.72,
+      "id": "8435e402-ee24-4961-9f69-848f7fd67680",
+      "symbol": "ADBE",
+      "qty": 45,
+      "price": 198.47,
       "direction": "SHORT",
-      "cost": 8814.960000000001
+      "cost": 8931.15
     }
   ],
-  "capital_committed": 17598.9
+  "capital_committed": 17882.35
 }
