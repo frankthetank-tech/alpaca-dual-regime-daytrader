@@ -9,9 +9,9 @@
   "entry_stop_price": 26.8,
   "stop_loss_price": 27.12,
   "take_profit_price": 25.96,
-  "order_status": "2_ORDERS_PLACED",
+  "order_status": "CLOSED_MOC",
   "order_id": null,
-  "last_updated": "2026-12-15T14:45:58.260969",
+  "last_updated": "2026-12-16T06:40:20.721405",
   "qualified_count": 13,
   "qualified_candidates": [
     "PFE",
